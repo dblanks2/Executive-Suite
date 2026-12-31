@@ -1,16 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Buyer Journey Checklist — DBRE</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Buyer Journey Checklist · DBRE</title></head><body>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--gold:#C9A84C;--gold-mid:#B8892A;--gold-border:rgba(201,168,76,0.22);--charcoal:#1A1A1A;--charcoal-mid:#2A2A2A;--charcoal-soft:#333;--cream:#FAF7F2;--cream-dark:#F0EBE0;--white:#fff;--body:#3A3A3A;--muted:#7A7268;--body-mid:#5A5A5A;--green:#2E7D52;--green-light:#EAF5EE;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 body{font-family:'Montserrat',sans-serif;background:var(--cream);color:var(--body);font-size:13.5px;line-height:1.7;}
 .hdr{background:var(--charcoal);padding:12px 40px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:100;}
-.hdr-brand{color:var(--gold);font-family:'Playfair Display',serif;font-size:14px;letter-spacing:0.08em;}
+.hdr-brand{color:var(--gold);font-family:'Cormorant Garamond',serif;font-weight:600;font-size:16px;letter-spacing:0.04em;}
 .hdr-sub{color:rgba(255,255,255,0.35);font-size:9px;letter-spacing:0.14em;text-transform:uppercase;margin-top:2px;}
 .hdr-right{display:flex;gap:8px;align-items:center;}
 .btn{font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:5px 12px;border-radius:2px;cursor:pointer;border:none;}
@@ -88,7 +84,7 @@ body{font-family:'Montserrat',sans-serif;background:var(--cream);color:var(--bod
 .tag-e{background:rgba(201,168,76,0.14);color:var(--gold-mid);}
 .tag-c{background:rgba(139,94,0,0.1);color:#8B5E00;}
 .tag-u{background:rgba(46,125,82,0.1);color:var(--green);}
-.tag-p{background:rgba(42,90,156,0.1);color:#2A5A9C;}
+.tag-p{background:rgba(26,26,26,0.08);color:var(--charcoal);}
 .tag-lx{background:rgba(201,168,76,0.2);color:#8B5E00;}
 .ftr{background:var(--charcoal);padding:16px 40px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--gold-border);margin-top:60px;}
 .ftr-l{font-size:11px;color:rgba(255,255,255,0.3);}
@@ -96,11 +92,8 @@ body{font-family:'Montserrat',sans-serif;background:var(--cream);color:var(--bod
 @media(max-width:600px){.hdr,.hero,.main,.txn-bar,.ftr{padding-left:16px;padding-right:16px;}.hero-inner{flex-direction:column;align-items:flex-start;}.prog-bar-outer{width:100%;}}
 @media print{.hdr{position:relative;}.hdr-right,.txn-bar,.overlay,.how-to{display:none!important;}.phase-body{display:block!important;}.chevron{display:none;}}
 </style>
-</head>
-<body>
-
 <header class="hdr">
-  <div><div class="hdr-brand">Dana Blanks Real Estate™</div><div class="hdr-sub">Buyer Journey · Advisor Checklist</div></div>
+  <div><div class="hdr-brand">Dana Blanks Real Estate®</div><div class="hdr-sub">Buyer Journey · Advisor Checklist</div></div>
   <div class="hdr-right">
     <button class="btn btn-danger" id="btn-delete">Delete</button>
     <button class="btn btn-ghost" id="btn-reset">Reset</button>
@@ -111,7 +104,7 @@ body{font-family:'Montserrat',sans-serif;background:var(--cream);color:var(--bod
 <div class="hero">
   <div class="hero-inner">
     <div>
-      <div class="hero-eyebrow">Dana Blanks Real Estate™ · Advisor Reference</div>
+      <div class="hero-eyebrow">Dana Blanks Real Estate® · Advisor Reference</div>
       <h1>Buyer Journey Checklist</h1>
       <div class="hero-sub" id="txn-name">Select or create a transaction below</div>
     </div>
@@ -169,32 +162,32 @@ body{font-family:'Montserrat',sans-serif;background:var(--cream);color:var(--bod
 
   <div id="checklist" style="display:none">
 
-    <div class="phase" id="ph-1"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">1</div><div class="phase-title">Lead</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-1">0/5</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
+    <div class="phase" id="ph-1"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">1</div><div class="phase-title">Lead</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-1">0/4</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
       <div class="item"><label><input type="checkbox" data-ph="1" id="b1-1"><span class="chkbox"></span><span class="txt"><span class="tag tag-p">Call</span>First call completed — thanked buyer, discovery conversation conducted</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="1" id="b1-2"><span class="chkbox"></span><span class="txt">Buyer's email address collected</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="1" id="b1-3"><span class="chkbox"></span><span class="txt"><span class="tag tag-e">Email</span>Post-Call Email sent — portal link + Buyer Readiness callout + HOME Buyer Guide attached + Buyer Information Sheet link<span class="note">Send same day, ideally within the hour. Use Post-Call Email — Buyer template (Message Center)</span></span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="1" id="b1-4"><span class="chkbox"></span><span class="txt">Buyer Information Sheet received and reviewed</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="1" id="b1-5"><span class="chkbox"></span><span class="txt">Follow-up completed if form not returned promptly</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="1" id="b1-3"><span class="chkbox"></span><span class="txt"><span class="tag tag-e">Email</span>Post-Call Email sent — portal link + Buyer Readiness callout + HOME Buyer Guide attached + request to schedule Buyer Consultation<span class="note">Send same day, ideally within the hour. Use Post-Call Email — Buyer template (Message Center)</span></span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="1" id="b1-4"><span class="chkbox"></span><span class="txt">Buyer Consultation date/time confirmed</span></label></div>
     </div></div></div>
 
-    <div class="phase" id="ph-2"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">2</div><div class="phase-title">Buyer Consultation</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-2">0/6</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
-      <div class="item"><label><input type="checkbox" data-ph="2" id="b2-1"><span class="chkbox"></span><span class="txt"><span class="tag tag-e">Email</span>Consultation Confirmation email sent immediately upon booking — Buyer Consultation Guide attached<span class="note">Use Consultation Confirmation — Buyer template (Message Center). Guide goes here, not in the day-before reminder.</span></span></label></div>
+    <div class="phase" id="ph-2"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">2</div><div class="phase-title">Buyer Consultation</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-2">0/7</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
+      <div class="item"><label><input type="checkbox" data-ph="2" id="b2-1"><span class="chkbox"></span><span class="txt"><span class="tag tag-e">Email</span>Consultation Confirmation email sent — Buyer Information Sheet link + Buyer Consultation Guide attached<span class="note">Use Consultation Confirmation — Buyer template (Message Center)</span></span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="2" id="b2-2"><span class="chkbox"></span><span class="txt">Calendar invite sent — date, time, format, brief agenda</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="2" id="b2-3"><span class="chkbox"></span><span class="txt"><span class="tag tag-e">Email</span>Day-before reminder sent — warm confirmation of time, no attachment needed</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="2" id="b2-3"><span class="chkbox"></span><span class="txt">Buyer Information Sheet received and reviewed</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="2" id="b2-4a"><span class="chkbox"></span><span class="txt"><span class="tag tag-e">Email</span>Day-before reminder sent — warm confirmation, no attachment needed</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="2" id="b2-4"><span class="chkbox"></span><span class="txt"><span class="tag tag-c">Compliance</span>Working with Real Estate Agents brochure reviewed at start of consultation<span class="note">NC agency disclosure required at first substantial contact</span></span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="2" id="b2-5"><span class="chkbox"></span><span class="txt">Buyer Consultation Presentation delivered — process, DBRE role, search criteria deep-dive</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="2" id="b2-6"><span class="chkbox"></span><span class="txt">Pre-approval status confirmed — lender referral provided if needed</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="2" id="b2-6"><span class="chkbox"></span><span class="txt">Pre-approval status confirmed — lender referral provided if needed<span class="note">Lender referrals come from the Preferred Partners Directory. Cash buyers: proof of funds is required before going under contract</span></span></label></div>
     </div></div></div>
 
     <div class="phase" id="ph-3"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">3</div><div class="phase-title">Buyer Agency Agreement</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-3">0/3</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
       <div class="item"><label><input type="checkbox" data-ph="3" id="b3-1"><span class="chkbox"></span><span class="txt">Exclusive Buyer Agency Agreement executed — terms reviewed with buyer before signing</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="3" id="b3-2"><span class="chkbox"></span><span class="txt"><span class="tag tag-u">Upload</span>Executed agreement uploaded to boardroom</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="3" id="b3-3"><span class="chkbox"></span><span class="txt">Buyer added to Contact Import Spreadsheet</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="3" id="b3-2"><span class="chkbox"></span><span class="txt"><span class="tag tag-u">Upload</span>Executed agreement uploaded to your Boardroom</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="3" id="b3-3b"><span class="chkbox"></span><span class="txt"><span class="tag tag-e">Email</span>Operations team notified that the signed agreement is in your Boardroom<span class="note">operations@danablanksrealestate.com or a Teams message</span></span></label></div>
     </div></div></div>
 
     <div class="phase" id="ph-4"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">4</div><div class="phase-title">Home Search Setup</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-4">0/5</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
-      <div class="item"><label><input type="checkbox" data-ph="4" id="b4-1"><span class="chkbox"></span><span class="txt">Private MLS subscription set up in Hive MLS — criteria based on consultation<span class="note">Set to ASAP for active buyers in competitive markets</span></span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="4" id="b4-2"><span class="chkbox"></span><span class="txt"><span class="tag tag-c">Compliance</span>Buyer opt-in verified — buyer clicked verification link in Hive MLS email<span class="note">Subscription is not active until opt-in is completed</span></span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="4" id="b4-1"><span class="chkbox"></span><span class="txt">Private MLS subscription set up — criteria based on consultation<span class="note">Hive MLS for the Cape Fear market, Doorify MLS for Wake County and the Triangle. Set to ASAP for active buyers in competitive markets</span></span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="4" id="b4-2"><span class="chkbox"></span><span class="txt"><span class="tag tag-c">Compliance</span>Buyer opt-in verified, where the MLS requires it<span class="note">Hive MLS: the subscription is not active until the buyer clicks the verification link in the email</span></span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="4" id="b4-3"><span class="chkbox"></span><span class="txt"><span class="tag tag-p">Call</span>Buyer contacted — subscription framed as private service, expectations set<span class="note">"When something catches your eye — come to me first"</span></span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="4" id="b4-4"><span class="chkbox"></span><span class="txt">Weekly active search check-in initiated</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="4" id="b4-5"><span class="chkbox"></span><span class="txt">Search criteria confirmed accurate — adjusted if buyer's needs have evolved</span></label></div>
@@ -203,32 +196,33 @@ body{font-family:'Montserrat',sans-serif;background:var(--cream);color:var(--bod
     <div class="phase" id="ph-5"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">5</div><div class="phase-title">Showings</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-5">0/5</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
       <div class="item"><label><input type="checkbox" data-ph="5" id="b5-1"><span class="chkbox"></span><span class="txt">Showing(s) scheduled via Broker Bay — access confirmed</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="5" id="b5-2"><span class="chkbox"></span><span class="txt">Calendar invite sent to buyer — property address(es), time, access notes</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="5" id="b5-3"><span class="chkbox"></span><span class="txt"><span class="tag tag-lx">Luxury</span>DBRE branded showing kit presented at first showing — notepad, pen, water</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="5" id="b5-3"><span class="chkbox"></span><span class="txt"><span class="tag tag-lx">Luxury</span>DBRE branded showing kit presented at first showing — notepad, pen, water<span class="note">Optional</span></span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="5" id="b5-4"><span class="chkbox"></span><span class="txt">Verbal feedback collected from buyer during each showing</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="5" id="b5-5"><span class="chkbox"></span><span class="txt"><span class="tag tag-p">Call</span>Same-day follow-up sent to buyer — advisor's thoughts on properties toured</span></label></div>
     </div></div></div>
 
-    <div class="phase" id="ph-6"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">6</div><div class="phase-title">Offer &amp; Under Contract</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-6">0/13</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
+    <div class="phase" id="ph-6"><div class="phase-hdr"><div class="phase-hdr-l"><div class="phase-num">6</div><div class="phase-title">Offer &amp; Under Contract</div></div><div class="phase-hdr-r"><span class="phase-cnt" id="cnt-6">0/14</span><span class="chevron">▼</span></div></div><div class="phase-body"><div class="items">
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-1"><span class="chkbox"></span><span class="txt">Cooperating Compensation (Form 220) requested from listing agent</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-2"><span class="chkbox"></span><span class="txt">Comparable properties researched — price verified against market</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-3"><span class="chkbox"></span><span class="txt">Tax records checked — ownership verified</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-4"><span class="chkbox"></span><span class="txt">Residential Property Disclosure (RPD) downloaded from MLS</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-3"><span class="chkbox"></span><span class="txt"><span class="tag tag-c">Compliance</span>Ownership verified — deed and county tax record match the seller’s name<span class="note">Required before the offer. For Sale By Owner: before the first showing. Save the research as PDFs in the Offer Gallery</span></span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-4"><span class="chkbox"></span><span class="txt">Residential Property Disclosure (RPD) downloaded from MLS<span class="note">Land: use the Vacant Land Disclosure</span></span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-5"><span class="chkbox"></span><span class="txt">Mineral Oil and Gas Disclosure (MOG) downloaded from MLS</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-6"><span class="chkbox"></span><span class="txt"><span class="tag tag-p">Call</span>Buyer called to walk through offer terms together — price, DD, earnest money, closing date agreed<span class="note">If multiple offers: refer to DBRE Multiple Offer Protocol — Buyer Side</span></span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-7"><span class="chkbox"></span><span class="txt">Offer prepared to reflect agreed terms — buyer walked through all documents before signing</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-8"><span class="chkbox"></span><span class="txt">Buyer signatures obtained on offer, RPD, MOG, Form 220, and any additional addenda</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-9"><span class="chkbox"></span><span class="txt"><span class="tag tag-e">Email</span>Signed offer package submitted to listing agent — RPD, MOG, Form 220 included</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-10"><span class="chkbox"></span><span class="txt"><span class="tag tag-u">Upload</span>MLS sheet and all submitted documents uploaded to boardroom</span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-10"><span class="chkbox"></span><span class="txt"><span class="tag tag-u">Upload</span>MLS sheet and all submitted documents uploaded to your Boardroom</span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-11"><span class="chkbox"></span><span class="txt">Buyer notified of submission — timeline expectations set<span class="note">"I'll reach out the moment I hear anything"</span></span></label></div>
       <div class="item"><label><input type="checkbox" data-ph="6" id="b6-12"><span class="chkbox"></span><span class="txt">Negotiation completed — contract revised to agreed terms; all parties have executed copy</span></label></div>
-      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-13"><span class="chkbox"></span><span class="txt">Transaction Initiation Form completed — all documents forwarded to TC<span class="note">Buyer congratulated — call or handwritten note sent</span></span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-13"><span class="chkbox"></span><span class="txt"><span class="tag tag-u">Upload</span>Executed contract uploaded to the Legacy Gallery and Transaction Initiation Form completed<span class="note">Form is pinned at the top of The Closing Table channel. Transaction Coordination is optional. Congratulate the buyer with a call or handwritten note</span></span></label></div>
+      <div class="item"><label><input type="checkbox" data-ph="6" id="b6-14"><span class="chkbox"></span><span class="txt"><span class="tag tag-u">Upload</span>Deal folder moved from Active Buyers to Under Contract<span class="note">Moving the folder is the Advisor’s job</span></span></label></div>
     </div></div></div>
 
   </div>
 </main>
 
 <footer class="ftr">
-  <div class="ftr-l">DBRE Buyer Journey Checklist v3.1 — 2026 · Internal Use Only</div>
+  <div class="ftr-l">DBRE Buyer Journey Checklist v3.2 — 2026 · Internal Use Only</div>
   <div class="ftr-r">Confidential</div>
 </footer>
 
@@ -343,5 +337,5 @@ var initData=load();var initKeys=Object.keys(initData);
 renderTabs();
 if(initKeys.length>0){switchTo(initKeys[0]);}else{updateProgress();}
 </script>
-</body>
-</html>
+
+</body></html>
